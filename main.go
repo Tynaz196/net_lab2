@@ -16,6 +16,10 @@ func main() {
 		fmt.Println("2. Task 1.2 - Website Fetcher")
 		fmt.Println("3. Task 2.1 - Calculator with Channels")
 		fmt.Println("4. Task 2.2 - Message Queue")
+		fmt.Println("5. Task 3.1 - File Downloader")
+		fmt.Println("6. Task 3.2 - Number Processor")
+		fmt.Println("7. Task 4.1 - Search Race")
+		fmt.Println("8. Task 5.1 - Library Simulation")
 		fmt.Println("0. Exit")
 		fmt.Print("Choose: ")
 
@@ -31,6 +35,14 @@ func main() {
 			concurrentCalculator()
 		case "4":
 			messageQueue()
+		case "5":
+			fileDownloader()
+		case "6":
+			numberProcessor()
+		case "7":
+			searchRace()
+		case "8":
+			librarySimulation()
 		case "0":
 			fmt.Println("Goodbye!")
 			return
